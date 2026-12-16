@@ -1,0 +1,99 @@
+/* ==========================================================================
+   AURA DENTAL — 3-Layer Design Token Spine
+   Product #18 (demo16, Single-Page) | Soft Fonts: TeX Gyre Schola + Varela Round
+   Themes: porcelain (default) | warm-oat | twilight-calm
+   ========================================================================== */
+
+:root {
+  --font-display: 'TeX Gyre Schola', 'Century Schoolbook', Georgia, serif;
+  --font-body: 'Varela Round', 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.015rem;
+  --text-lg: 1.16rem;
+  --text-xl: 1.44rem;
+  --text-2xl: clamp(1.75rem, 2.8vw, 2.35rem);
+  --text-3xl: clamp(2.2rem, 4.2vw, 3.4rem);
+
+  --leading-tight: 1.22;
+  --leading-snug: 1.4;
+  --leading-body: 1.72;
+
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+
+  --ease-breath: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.25, 0.8, 0.25, 1);
+  --dur-fast: 220ms;
+  --dur-med: 480ms;
+  --dur-slow: 820ms;
+
+  --container-max: 1160px;
+}
+
+/* Theme 1: Porcelain (Default Light Spa) */
+:root,
+[data-theme="porcelain"] {
+  --bg: #F6F7F4;
+  --bg-subtle: #EDF0EA;
+  --surface: #FFFFFF;
+  --surface-tint: #F1F4EE;
+  --fg: #232B28;
+  --fg-muted: #55615C;
+  --fg-soft: #7B8782;
+  --border: rgba(35, 43, 40, 0.1);
+  --border-strong: rgba(35, 43, 40, 0.19);
+  --accent: #48746A;
+  --accent-hover: #3A5F57;
+  --accent-soft: rgba(72, 116, 106, 0.11);
+  --accent-fg: #FAFBF9;
+  --sand: #B78E6B;
+  --shadow-soft: 0 18px 44px rgba(35, 43, 40, 0.065);
+  --shadow-card: 0 8px 24px rgba(35, 43, 40, 0.045);
+  --nav-bg: rgba(246, 247, 244, 0.9);
+}
+
+/* Theme 2: Warm Oat (Soft Botanical Neutral) */
+[data-theme="warm-oat"] {
+  --bg: #F4EFE8;
+  --bg-subtle: #EAE3D8;
+  --surface: #FCF9F4;
+  --surface-tint: #EFE9DF;
+  --fg: #2B2520;
+  --fg-muted: #5F564D;
+  --fg-soft: #877C71;
+  --border: rgba(43, 37, 32, 0.11);
+  --border-strong: rgba(43, 37, 32, 0.2);
+  --accent: #8C6A54;
+  --accent-hover: #735542;
+  --accent-soft: rgba(140, 106, 84, 0.12);
+  --accent-fg: #FCF9F4;
+  --sand: #6E8275;
+  --shadow-soft: 0 18px 44px rgba(43, 37, 32, 0.07);
+  --shadow-card: 0 8px 24px rgba(43, 37, 32, 0.05);
+  --nav-bg: rgba(244, 239, 232, 0.92);
+}
+
+/* Theme 3: Twilight Calm (Serene Eucalyptus Dark) */
+[data-theme="twilight-calm"] {
+  --bg: #18201E;
+  --bg-subtle: #1E2825;
+  --surface: #212B28;
+  --surface-tint: #283431;
+  --fg: #ECF0EC;
+  --fg-muted: #B6C2BC;
+  --fg-soft: #889690;
+  --border: rgba(236, 240, 236, 0.12);
+  --border-strong: rgba(236, 240, 236, 0.24);
+  --accent: #8BB8AC;
+  --accent-hover: #9EC7BC;
+  --accent-soft: rgba(139, 184, 172, 0.15);
+  --accent-fg: #151C1A;
+  --sand: #D3B294;
+  --shadow-soft: 0 20px 48px rgba(0, 0, 0, 0.34);
+  --shadow-card: 0 10px 26px rgba(0, 0, 0, 0.24);
+  --nav-bg: rgba(24, 32, 30, 0.92);
+}
